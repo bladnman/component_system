@@ -1,0 +1,144 @@
+/* Animation Tokens - Design System Foundation */
+
+@theme {
+  /* Duration Scale */
+  --duration-0: 0ms;
+  --duration-75: 75ms;
+  --duration-100: 100ms;
+  --duration-150: 150ms;
+  --duration-200: 200ms;
+  --duration-300: 300ms;
+  --duration-500: 500ms;
+  --duration-700: 700ms;
+  --duration-1000: 1000ms;
+
+  /* Easing Functions */
+  --ease-linear: linear;
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Semantic Animations - Component-specific */
+:root {
+  /* Interaction Timings */
+  --transition-fast: var(--duration-150);
+  --transition-normal: var(--duration-200);
+  --transition-slow: var(--duration-300);
+
+  /* Default Easing */
+  --transition-ease: var(--ease-in-out);
+
+  /* Common Transitions */
+  --transition-colors: color var(--transition-normal) var(--transition-ease),
+                       background-color var(--transition-normal) var(--transition-ease),
+                       border-color var(--transition-normal) var(--transition-ease);
+  --transition-opacity: opacity var(--transition-normal) var(--transition-ease);
+  --transition-shadow: box-shadow var(--transition-normal) var(--transition-ease);
+  --transition-transform: transform var(--transition-normal) var(--transition-ease);
+  --transition-all: all var(--transition-normal) var(--transition-ease);
+}
+
+/* Keyframe Animations */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes slideInFromTop {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromBottom {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@theme {
+  /* Animation Names */
+  --animate-spin: spin 1s linear infinite;
+  --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-bounce: bounce 1s infinite;
+  --animate-fade-in: fadeIn var(--duration-200) var(--ease-out);
+  --animate-fade-out: fadeOut var(--duration-200) var(--ease-in);
+  --animate-slide-in-top: slideInFromTop var(--duration-300) var(--ease-out);
+  --animate-slide-in-bottom: slideInFromBottom var(--duration-300) var(--ease-out);
+  --animate-scale-in: scaleIn var(--duration-200) var(--ease-out);
+  --animate-shimmer: shimmer 2s linear infinite;
+}

@@ -1,0 +1,70 @@
+/* Typography Tokens - Design System Foundation */
+
+@theme {
+  /* Font Families */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Font Sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+
+  /* Line Heights */
+  --leading-none: 1;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+
+  /* Font Weights */
+  --font-thin: 100;
+  --font-extralight: 200;
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+  --font-black: 900;
+
+  /* Letter Spacing */
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+}
+
+/* Semantic Typography - Component text styles */
+:root {
+  /* Headings */
+  --text-heading-1: var(--text-4xl);
+  --text-heading-2: var(--text-3xl);
+  --text-heading-3: var(--text-2xl);
+  --text-heading-4: var(--text-xl);
+  --text-heading-5: var(--text-lg);
+  --text-heading-6: var(--text-base);
+
+  /* Body Text */
+  --text-body-lg: var(--text-lg);
+  --text-body: var(--text-base);
+  --text-body-sm: var(--text-sm);
+
+  /* UI Text */
+  --text-label: var(--text-sm);
+  --text-caption: var(--text-xs);
+  --text-button: var(--text-sm);
+  --text-input: var(--text-base);
+
+  /* Code */
+  --text-code: var(--text-sm);
+}

@@ -1,0 +1,9 @@
+/* Default Light Theme - Semantic token overrides */
+/* These values are set in colors.css :root by default */
+/* This file exists for clarity and potential future customization */
+
+:root,
+[data-theme="default"],
+[data-theme="light"] {
+  color-scheme: light;
+}

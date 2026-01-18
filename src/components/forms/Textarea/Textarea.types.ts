@@ -1,0 +1,7 @@
+import type { TextareaHTMLAttributes } from 'react'
+
+export interface TextareaProps extends TextareaHTMLAttributes<HTMLTextAreaElement> {
+  error?: boolean
+  errorMessage?: string
+  resize?: 'none' | 'vertical' | 'horizontal' | 'both'
+}
